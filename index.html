@@ -101,31 +101,12 @@
     .nav-btn svg { flex-shrink: 0; }
     .nav-btn:hover { background: #f3f4f5; color: var(--tkp-ink); }
     .nav-btn.nav-aktif { background: var(--tkp-green-soft); color: var(--tkp-green); font-weight: 700; border-left-color: var(--tkp-green); }
-    .nav-label, .sb-status-text {
+    .nav-label {
       max-width: 100%; overflow: hidden; white-space: nowrap;
       transition: max-width var(--sb-dur) var(--sb-ease), opacity .25s ease;
     }
 
-    .sb-status-wrap { margin-top: auto; padding-top: 1.25rem; }
-    .sb-status {
-      background: var(--tkp-green-soft); border: 1px solid var(--tkp-green-line); border-radius: .75rem;
-      padding: .8rem; display: flex; align-items: center; gap: .7rem;
-      transition: gap var(--sb-dur) var(--sb-ease), padding var(--sb-dur) var(--sb-ease);
-    }
-    .sb-status-ico {
-      width: 2rem; height: 2rem; border-radius: .5rem; background: #fff;
-      color: var(--tkp-green); display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-      box-shadow: 0 1px 4px rgba(0,170,91,.12);
-    }
-    .sb-status-text { flex: 1; min-width: 0; }
-    .sb-status-title { font-size: .78rem; font-weight: 800; margin: 0; color: #006c39; }
-    .sb-status-sub { font-size: .69rem; color: #008c4a; margin: .1rem 0 0; }
-    .sb-status-dot {
-      width: 8px; height: 8px; border-radius: 9999px; background: var(--tkp-green);
-      box-shadow: 0 0 0 3px rgba(0,170,91,.2); flex-shrink: 0;
-      transition: width var(--sb-dur) var(--sb-ease), opacity .25s ease;
-    }
-    .sb-foot { display: flex; justify-content: space-between; align-items: center; padding: .9rem .35rem 0; font-size: .72rem; color: #9fa6b0; }
+    .sb-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; padding: .9rem .35rem 0; font-size: .72rem; color: #9fa6b0; }
     .sb-foot p { margin: 0; }
 
     @media (min-width: 901px) {
@@ -133,9 +114,7 @@
       .sb-collapsed .sb-toggle { margin-left: .35rem; }
       .sb-collapsed .sb-brand, .sb-collapsed .sb-section { max-height: 0; opacity: 0; padding-top: 0; padding-bottom: 0; border-bottom-color: transparent; }
       .sb-collapsed .sb-foot { max-height: 0; opacity: 0; padding-top: 0; }
-      .sb-collapsed .nav-label, .sb-collapsed .sb-status-text { max-width: 0; opacity: 0; }
-      .sb-collapsed .sb-status-dot { width: 0; opacity: 0; box-shadow: none; }
-      .sb-collapsed .sb-status { gap: 0; padding: .5rem; justify-content: center; }
+      .sb-collapsed .nav-label { max-width: 0; opacity: 0; }
       .sb-collapsed .nav-btn { gap: 0; padding-left: 0; padding-right: 0; justify-content: center; border-left-width: 0; }
     }
 
@@ -152,44 +131,17 @@
     }
     .tkp-util-promo { display: inline-flex; align-items: center; gap: .4rem; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .tkp-util-promo strong { color: var(--tkp-ink); font-weight: 700; }
-    .tkp-util-links { display: flex; align-items: center; gap: 1.1rem; flex-shrink: 0; }
-    .tkp-util-link { border: 0; background: transparent; padding: 0; font-family: inherit; font-size: .74rem; color: var(--tkp-sub); cursor: pointer; transition: color .15s ease; }
-    .tkp-util-link:hover { color: var(--tkp-green); }
 
     .tkp-navbar {
-      position: sticky; top: 0; z-index: 30; background: #fff; border-bottom: 1px solid var(--tkp-line);
+      background: #fff; border-bottom: 1px solid var(--tkp-line);
       box-shadow: 0 1px 6px 0 rgba(49,53,59,.07); padding: .65rem 2rem;
     }
     .tkp-nav-main { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
     .tkp-nav-left { display: flex; align-items: center; gap: .65rem; min-width: 0; }
     .tkp-mob-toggle { display: none; margin: 0; }
     .tkp-mob-brand { display: none; font-size: 1.05rem; font-weight: 800; color: var(--tkp-green); letter-spacing: -.02em; }
-    .tkp-kat-btn {
-      display: inline-flex; align-items: center; gap: .4rem; padding: .42rem .75rem; border-radius: .5rem;
-      border: 1px solid transparent; background: transparent; color: var(--tkp-ink);
-      font-family: inherit; font-size: .82rem; font-weight: 700; cursor: pointer; transition: all .15s ease;
-    }
-    .tkp-kat-btn:hover { background: #f3f4f5; color: var(--tkp-green); }
-    .tkp-quick-pills { display: flex; align-items: center; gap: .4rem; overflow-x: auto; }
-    .tkp-quick-pill {
-      padding: .3rem .7rem; border-radius: 9999px; border: 1px solid var(--tkp-line); background: #fff;
-      color: var(--tkp-sub); font-family: inherit; font-size: .74rem; font-weight: 600; white-space: nowrap; cursor: pointer; transition: all .15s ease;
-    }
-    .tkp-quick-pill:hover { border-color: var(--tkp-green); color: var(--tkp-green); background: var(--tkp-green-soft); }
 
     .tkp-nav-right { display: flex; align-items: center; gap: .55rem; flex-shrink: 0; }
-    .tkp-icon-btn {
-      position: relative; display: inline-flex; align-items: center; justify-content: center;
-      width: 2.2rem; height: 2.2rem; border-radius: .5rem; border: 0; background: transparent;
-      color: var(--tkp-sub); cursor: pointer; transition: background .15s ease, color .15s ease;
-    }
-    .tkp-icon-btn:hover { background: #f3f4f5; color: var(--tkp-ink); }
-    .tkp-badge-num {
-      position: absolute; top: 2px; right: 1px; min-width: 1.1rem; height: 1.1rem; padding: 0 .28rem;
-      border-radius: 9999px; background: #f94d63; color: #fff; border: 1.5px solid #fff;
-      font-size: .64rem; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; line-height: 1;
-    }
-    .tkp-divider { width: 1px; height: 1.4rem; background: var(--tkp-line); margin: 0 .15rem; }
     .tkp-chip-btn {
       display: inline-flex; align-items: center; gap: .45rem; padding: .32rem .6rem; border-radius: .5rem;
       border: 0; background: transparent; color: var(--tkp-ink); font-family: inherit; font-size: .8rem; font-weight: 600;
@@ -200,11 +152,9 @@
     .tkp-mini-ava {
       width: 1.65rem; height: 1.65rem; border-radius: 9999px; background: var(--tkp-green); color: #fff;
       font-size: .68rem; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+      overflow: hidden;
     }
-    .tkp-unit-ico {
-      width: 1.65rem; height: 1.65rem; border-radius: 9999px; background: var(--tkp-green-soft); color: var(--tkp-green);
-      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
-    }
+    .ava-img { width: 100%; height: 100%; object-fit: cover; border-radius: 9999px; display: block; }
     .tkp-loc-row {
       display: flex; align-items: center; justify-content: flex-end; gap: .3rem;
       margin-top: .35rem; padding-top: .35rem; border-top: 1px solid #f3f4f5; font-size: .74rem; color: var(--tkp-sub);
@@ -225,11 +175,7 @@
       .sb-open-mobile #sidebar { transform: none; visibility: visible; box-shadow: 8px 0 28px rgba(33,33,33,.22); transition: transform var(--sb-dur) var(--sb-ease), visibility 0s; }
       .sb-open-mobile .sb-backdrop { opacity: 1; visibility: visible; transition: opacity var(--sb-dur) var(--sb-ease), visibility 0s; }
       .tkp-mob-toggle, .tkp-mob-brand { display: inline-flex; }
-      .tkp-kat-btn, .tkp-quick-pills, .tkp-unit-chip { display: none; }
       .tkp-util, .tkp-navbar { padding-left: 1.15rem; padding-right: 1.15rem; }
-    }
-    @media (max-width: 640px) {
-      .tkp-util-links { display: none; }
     }
     @media (prefers-reduced-motion: reduce) {
       #sidebar, #sidebar *, .sb-toggle, .sb-backdrop { transition-duration: .01ms !important; transition-delay: 0s !important; }
@@ -261,18 +207,13 @@
     .dot-8 { width: 8px; height: 8px; border-radius: 9999px; flex-shrink: 0; }
     .dot-emerald { background: var(--tkp-green); }
 
-    .tabs-wrap { margin-top: 1.25rem; }
     .tab-pane { display: flex; flex-direction: column; gap: 1.25rem; }
 
     .metrics-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
     @media (max-width: 768px) { .metrics-grid { grid-template-columns: 1fr; } }
     .metric-card { padding: 1.25rem; display: flex; flex-direction: column; transition: transform .15s ease, box-shadow .15s ease; }
     .metric-card:hover { transform: translateY(-2px); box-shadow: 0 4px 14px rgba(49,53,59,.14); }
-    .metric-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: .75rem; }
-    .metric-ico { width: 2.25rem; height: 2.25rem; border-radius: .6rem; display: flex; align-items: center; justify-content: center; }
-    .ico-blue { background: #ebf5ff; color: #1976d2; }
-    .ico-green { background: var(--tkp-green-soft); color: var(--tkp-green); }
-    .ico-teal { background: #e6f9f3; color: #008c4a; }
+    .metric-head { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin-bottom: .45rem; }
     .metric-badge { padding: .22rem .65rem; border-radius: 9999px; font-size: .72rem; font-weight: 700; background: #f3f4f5; color: var(--tkp-sub); margin: 0; }
     .metric-label { font-size: .84rem; font-weight: 600; color: var(--tkp-sub); margin: 0; }
     .metric-val-row { display: flex; align-items: baseline; gap: .25rem; margin: .45rem 0 .7rem; }
@@ -291,10 +232,6 @@
       display: flex; align-items: center; gap: 1.1rem; box-shadow: var(--tkp-shadow); transition: all .25s ease;
     }
     @media (max-width: 640px) { .status-banner { flex-direction: column; align-items: flex-start; } }
-    .banner-ico {
-      width: 2.9rem; height: 2.9rem; border-radius: .75rem; background: #fff; color: var(--tkp-green);
-      display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 2px 8px rgba(49,53,59,.08);
-    }
     .banner-body { flex: 1; min-width: 0; }
     .banner-eyebrow { font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--tkp-green-dark); margin: 0; }
     .banner-title { font-size: 1.2rem; font-weight: 800; color: #006c39; margin: .2rem 0; }
@@ -319,9 +256,10 @@
     .btn-csv { background: var(--tkp-green); color: #fff; border: 1px solid var(--tkp-green); }
     .btn-csv:hover { background: var(--tkp-green-dark); border-color: var(--tkp-green-dark); }
 
-    .table-scroll { overflow-x: auto; border: 1px solid var(--tkp-line); border-radius: .6rem; }
+    .table-scroll { overflow: auto; max-height: 360px; border: 1px solid var(--tkp-line); border-radius: .6rem; }
     .grid-table { display: grid; grid-template-columns: 1.3fr .7fr .8fr 1.6fr 1fr; min-width: 680px; width: 100%; }
     .th-cell {
+      position: sticky; top: 0; z-index: 1;
       background: #f8f9fa; padding: .75rem .9rem; font-size: .73rem; font-weight: 800;
       text-transform: uppercase; letter-spacing: .04em; color: var(--tkp-sub); border-bottom: 1px solid var(--tkp-line);
     }
@@ -338,10 +276,6 @@
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.1rem;
     }
     .sim-info { display: flex; align-items: center; gap: .85rem; }
-    .sim-ico {
-      width: 2.5rem; height: 2.5rem; border-radius: .6rem; background: var(--tkp-green-soft);
-      color: var(--tkp-green); display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-    }
     .sim-title { font-size: .95rem; font-weight: 800; margin: 0; color: var(--tkp-ink); }
     .sim-sub { font-size: .78rem; color: var(--tkp-sub); margin: .15rem 0 0; }
     .sim-btns { display: flex; flex-wrap: wrap; gap: .5rem; }
@@ -408,12 +342,21 @@
 
     .profil-ringkasan { padding: 1.4rem 1.5rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem; }
     .profil-identitas { display: flex; align-items: center; gap: 1.1rem; min-width: 0; }
+    .profil-ava-box { display: flex; flex-direction: column; align-items: center; gap: .45rem; flex-shrink: 0; }
     .profil-avatar {
-      width: 4rem; height: 4rem; border-radius: 9999px; flex-shrink: 0;
-      background: linear-gradient(135deg,#00aa5b,#007940); color: #fff;
+      width: 4.4rem; height: 4.4rem; border-radius: 9999px; flex-shrink: 0; position: relative; overflow: hidden;
+      background: linear-gradient(135deg,#00aa5b,#007940); color: #fff; border: 0; padding: 0; cursor: pointer;
       display: flex; align-items: center; justify-content: center; font-size: 1.3rem; font-weight: 800; letter-spacing: .02em;
-      box-shadow: 0 6px 16px rgba(0,170,91,.24);
+      box-shadow: 0 6px 16px rgba(0,170,91,.24); transition: filter .15s ease, transform .15s ease;
     }
+    .profil-avatar:hover { filter: brightness(1.05); transform: scale(1.02); }
+    .profil-foto-aksi { display: flex; align-items: center; gap: .35rem; }
+    .profil-foto-btn {
+      border: 1px solid var(--tkp-line); background: #fff; color: var(--tkp-sub); border-radius: 9999px;
+      padding: .2rem .6rem; font-family: inherit; font-size: .7rem; font-weight: 700; cursor: pointer; transition: all .15s ease;
+    }
+    .profil-foto-btn:hover { border-color: var(--tkp-green); color: var(--tkp-green); background: var(--tkp-green-soft); }
+    .profil-foto-btn.hapus:hover { border-color: #ffb3c4; color: #b8143a; background: #ffeaef; }
     .profil-nama-utama { font-size: 1.25rem; font-weight: 800; color: var(--tkp-ink); margin: 0; }
     .profil-meta { font-size: .83rem; color: var(--tkp-sub); margin: .2rem 0 .5rem; }
     .profil-pills { display: flex; flex-wrap: wrap; gap: .45rem; }
@@ -487,7 +430,7 @@
           </div>
         </div>
         <button type="submit" class="auth-btn-utama">Masuk ke Dashboard</button>
-        <div class="login-info-demo">Akun default: <strong>admin</strong> &nbsp;|&nbsp; Password: <strong>123456</strong></div>
+        <div class="login-info-demo">Akun default: <strong>admin</strong> / <strong>123456</strong> &nbsp;|&nbsp; <strong>user</strong> / <strong>user</strong></div>
       </form>
 
       <form id="form-daftar" class="hidden" onsubmit="prosesDaftar(event)">
@@ -557,19 +500,6 @@
         </button>
       </nav>
 
-      <div class="sb-status-wrap">
-        <div class="sb-status">
-          <div class="sb-status-ico">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-          </div>
-          <div class="sb-status-text">
-            <p class="sb-status-title">Sistem aktif</p>
-            <p class="sb-status-sub">Semua sensor terhubung</p>
-          </div>
-          <span class="sb-status-dot"></span>
-        </div>
-      </div>
-
       <div class="sb-foot"><p>SBS Monitor</p><p>v1.0</p></div>
     </aside>
 
@@ -578,12 +508,6 @@
         <div class="tkp-util-promo">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00aa5b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           <span><strong>Monitoring Real-Time + Kontrol AC Otomatis</strong> pada dashboard SBS</span>
-        </div>
-        <div class="tkp-util-links">
-          <button type="button" class="tkp-util-link" onclick="tampilTab('dashboard')">Tentang Sistem</button>
-          <button type="button" class="tkp-util-link" onclick="tampilTab('statistik')">Pusat Statistik</button>
-          <button type="button" class="tkp-util-link" onclick="downloadCSV()">Unduh Laporan</button>
-          <button type="button" class="tkp-util-link" onclick="tampilTab('profil')">Pengaturan Akun</button>
         </div>
       </div>
 
@@ -594,34 +518,9 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
             </button>
             <span class="tkp-mob-brand">Monitor SBS</span>
-            <button type="button" class="tkp-kat-btn" onclick="tampilTab('dashboard')">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
-              <span>Kategori</span>
-            </button>
-            <div class="tkp-quick-pills" aria-label="Pintasan kategori">
-              <button type="button" class="tkp-quick-pill" onclick="tampilTab('dashboard')">Suhu &amp; Kelembapan</button>
-              <button type="button" class="tkp-quick-pill" onclick="tampilTab('dashboard')">Kontrol AC Sismin 2</button>
-              <button type="button" class="tkp-quick-pill" onclick="tampilTab('statistik')">Sebaran Kondisi</button>
-              <button type="button" class="tkp-quick-pill" onclick="tampilTab('profil')">Profil User</button>
-            </div>
           </div>
 
           <div class="tkp-nav-right">
-            <button type="button" class="tkp-icon-btn" onclick="tampilTab('statistik')" title="6 kategori indikator kondisi">
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-              <span class="tkp-badge-num" style="background:#00aa5b">6</span>
-            </button>
-            <button type="button" class="tkp-icon-btn" onclick="tampilTab('dashboard')" title="Jumlah data riwayat tersimpan">
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-              <span id="top-jml-data" class="tkp-badge-num">0</span>
-            </button>
-            <span class="tkp-divider" aria-hidden="true"></span>
-            <button type="button" class="tkp-chip-btn tkp-unit-chip" onclick="tampilTab('dashboard')" title="Unit perangkat aktif">
-              <span class="tkp-unit-ico">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-              </span>
-              <span>Sismin 1 &amp; 2</span>
-            </button>
             <button type="button" class="tkp-chip-btn" onclick="tampilTab('profil')" title="Buka profil pengguna">
               <span id="top-user-ava" class="tkp-mini-ava">AD</span>
               <span id="top-user-nama">Administrator SBS</span>
@@ -640,54 +539,44 @@
 
       <main class="main">
 
-      <header class="surface app-header">
-        <div>
-          <p class="eyebrow">SISTEM PREVENTIF</p>
-          <h2 class="app-title">Sick Building Syndrome</h2>
-          <p class="app-sub">Integrasi sensor ruangan dan kontrol AC otomatis</p>
-        </div>
-        <div class="conn-pill">
-          <span class="dot-8 dot-emerald"></span>
-          <span id="koneksi-badge">Menghubungkan...</span>
-        </div>
-      </header>
-
       <div class="tabs-wrap">
         <!-- Tab 1: Dashboard -->
         <div id="tab-dashboard" class="tab-pane">
+          <header class="surface app-header">
+            <div>
+              <p class="eyebrow">SISTEM PREVENTIF</p>
+              <h2 class="app-title">Sick Building Syndrome</h2>
+              <p class="app-sub">Integrasi sensor ruangan dan kontrol AC otomatis</p>
+            </div>
+            <div class="conn-pill">
+              <span class="dot-8 dot-emerald"></span>
+              <span id="koneksi-badge">Menghubungkan...</span>
+            </div>
+          </header>
           <section class="metrics-grid">
             <article class="surface metric-card">
               <div class="metric-head">
-                <span class="metric-ico ico-blue">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
-                </span>
+                <p class="metric-label">Suhu ruangan</p>
                 <p id="badge-suhu" class="metric-badge">Stabil</p>
               </div>
-              <p class="metric-label">Suhu ruangan</p>
               <div class="metric-val-row"><p id="val-suhu" class="metric-val">24.8</p><p class="metric-unit">°C</p></div>
               <p class="metric-foot">Rentang nyaman 23–26°C</p>
             </article>
 
             <article class="surface metric-card">
               <div class="metric-head">
-                <span class="metric-ico ico-green">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
-                </span>
+                <p class="metric-label">Kelembapan</p>
                 <p id="badge-lembap" class="metric-badge">Normal</p>
               </div>
-              <p class="metric-label">Kelembapan</p>
               <div class="metric-val-row"><p id="val-lembap" class="metric-val">58</p><p class="metric-unit">%</p></div>
               <p class="metric-foot">Ideal kelembapan 40–60%</p>
             </article>
 
             <article class="surface metric-card">
               <div class="metric-head">
-                <span class="metric-ico ico-teal">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg>
-                </span>
+                <p class="metric-label">Kontrol AC · Sismin 2</p>
                 <p class="metric-badge">Otomatis</p>
               </div>
-              <p class="metric-label">Kontrol AC · Sismin 2</p>
               <div class="metric-ac-pill">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
                 <span id="val-ac">Mode Normal</span>
@@ -697,9 +586,6 @@
           </section>
 
           <section id="banner-kondisi" class="status-banner">
-            <div class="banner-ico">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
             <div class="banner-body">
               <p class="banner-eyebrow">INDIKATOR SISTEM MINIMUM 1</p>
               <p id="teks-kondisi" class="banner-title">Suhu normal — ruangan sehat</p>
@@ -741,11 +627,8 @@
             </div>
           </section>
 
-          <section class="sim-bar">
+          <section id="panel-simulator" class="sim-bar hidden">
             <div class="sim-info">
-              <span class="sim-ico">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-              </span>
               <div>
                 <p class="sim-title">Simulator data sensor</p>
                 <p class="sim-sub">Uji respons sistem tanpa perangkat keras</p>
@@ -801,7 +684,14 @@
         <div id="tab-profil" class="tab-pane hidden">
           <section class="surface profil-ringkasan">
             <div class="profil-identitas">
-              <div id="profil-avatar" class="profil-avatar">AD</div>
+              <div class="profil-ava-box">
+                <button type="button" id="profil-avatar" class="profil-avatar" onclick="$('input-foto-profil').click()" title="Klik untuk unggah foto profil" aria-label="Ubah foto profil">AD</button>
+                <input id="input-foto-profil" type="file" accept="image/*" class="hidden" onchange="prosesUnggahFoto(event)" />
+                <div class="profil-foto-aksi">
+                  <button type="button" class="profil-foto-btn" onclick="$('input-foto-profil').click()">Ubah Foto</button>
+                  <button type="button" id="btn-hapus-foto" class="profil-foto-btn hapus hidden" onclick="hapusFotoProfil()">Hapus</button>
+                </div>
+              </div>
               <div>
                 <p class="eyebrow">PROFIL PENGGUNA</p>
                 <h2 id="profil-view-nama" class="profil-nama-utama">Administrator SBS</h2>
@@ -914,27 +804,48 @@
       perbaruiSidebar();
     }
 
-    /* Autentikasi & profil (localStorage)
-       shortcut: autentikasi demo lokal di browser (tanpa server/Firebase Auth), upgrade ke Firebase Auth + Security Rules sebelum dipakai publik */
+    /* Autentikasi & profil (sinkron Firebase Realtime Database + cache localStorage)
+       shortcut: password disimpan langsung di RTDB untuk demo, upgrade ke Firebase Auth + Security Rules sebelum dipakai publik */
     const KUNCI_AKUN = 'sbs-daftar-akun';
     const KUNCI_USER_AKTIF = 'sbs-user-aktif';
-    const AKUN_BAWAAN = [{
-      akun: 'admin', password: '123456', nama: 'Administrator SBS', jenisKelamin: 'Laki-laki',
-      tanggalLahir: '', email: 'admin@sbs-monitor.id', telepon: '', peran: 'Operator Ruangan',
-      instansi: 'Telkom University Surabaya', alamat: ''
-    }];
+    const AKUN_BAWAAN = [
+      {
+        akun: 'admin', password: '123456', nama: 'Administrator SBS', jenisKelamin: 'Laki-laki',
+        tanggalLahir: '', email: 'admin@sbs-monitor.id', telepon: '', peran: 'Operator Ruangan',
+        instansi: 'Telkom University Surabaya', alamat: '', foto: ''
+      },
+      {
+        akun: 'user', password: 'user', nama: 'User SBS', jenisKelamin: 'Laki-laki',
+        tanggalLahir: '', email: 'user@sbs-monitor.id', telepon: '', peran: 'Pengguna',
+        instansi: 'Telkom University Surabaya', alamat: '', foto: ''
+      }
+    ];
     const FIELD_PROFIL = [
       ['profil-nama', 'nama'], ['profil-akun', 'akun'], ['profil-jk', 'jenisKelamin'],
       ['profil-tgl-lahir', 'tanggalLahir'], ['profil-email', 'email'], ['profil-telepon', 'telepon'],
       ['profil-peran', 'peran'], ['profil-instansi', 'instansi'], ['profil-alamat', 'alamat']
     ];
+    const kunciAkunDB = akun => String(akun || '').trim().toLowerCase().replace(/[.#$\[\]\/]/g, '_');
+
+    function pastikanAkunBawaan(daftar) {
+      let berubah = false;
+      const hasil = daftar.map(u => ({ foto: '', ...u }));
+      AKUN_BAWAAN.forEach(def => {
+        if (!hasil.some(u => u.akun.toLowerCase() === def.akun.toLowerCase())) {
+          hasil.push({ ...def });
+          berubah = true;
+        }
+      });
+      if (berubah) tulisLS(KUNCI_AKUN, JSON.stringify(hasil));
+      return hasil;
+    }
 
     function muatDaftarAkun() {
       const mentah = bacaLS(KUNCI_AKUN);
       if (!mentah) { tulisLS(KUNCI_AKUN, JSON.stringify(AKUN_BAWAAN)); return AKUN_BAWAAN.map(u => ({ ...u })); }
       try {
         const parsed = JSON.parse(mentah);
-        return Array.isArray(parsed) && parsed.length ? parsed : AKUN_BAWAAN.map(u => ({ ...u }));
+        return Array.isArray(parsed) && parsed.length ? pastikanAkunBawaan(parsed) : AKUN_BAWAAN.map(u => ({ ...u }));
       } catch { return AKUN_BAWAAN.map(u => ({ ...u })); }
     }
     const simpanDaftarAkun = daftar => tulisLS(KUNCI_AKUN, JSON.stringify(daftar));
@@ -973,11 +884,27 @@
       return (bagian.length >= 2 ? bagian[0][0] + bagian[1][0] : (bagian[0] || 'US').slice(0, 2)).toUpperCase();
     }
 
+    function renderAvatar(el, foto, inisial) {
+      if (!el) return;
+      el.textContent = '';
+      if (typeof foto === 'string' && foto.startsWith('data:image/')) {
+        const img = document.createElement('img');
+        img.src = foto;
+        img.alt = 'Foto profil';
+        img.className = 'ava-img';
+        el.appendChild(img);
+      } else {
+        el.textContent = inisial;
+      }
+    }
+
     function muatProfilKeUI(user) {
       if (!user) return;
       const inisial = buatInisial(user.nama);
-      $('profil-avatar').textContent = inisial;
-      $('top-user-ava').textContent = inisial;
+      const punyaFoto = typeof user.foto === 'string' && user.foto.startsWith('data:image/');
+      renderAvatar($('profil-avatar'), user.foto, inisial);
+      renderAvatar($('top-user-ava'), user.foto, inisial);
+      $('btn-hapus-foto')?.classList.toggle('hidden', !punyaFoto);
       $('top-user-nama').textContent = user.nama || user.akun || 'Pengguna';
       $('top-lokasi').textContent = user.instansi || 'Lokasi belum diisi';
       $('profil-view-nama').textContent = user.nama || 'Pengguna';
@@ -986,7 +913,77 @@
       $('profil-view-instansi').textContent = user.instansi || 'Instansi belum diisi';
       $('profil-view-email').textContent = user.email || 'Email belum diisi';
       FIELD_PROFIL.forEach(([id, key]) => { $(id).value = user[key] || (key === 'jenisKelamin' ? 'Laki-laki' : ''); });
+      const isAdmin = String(user.akun || '').trim().toLowerCase() === 'admin';
+      window.__sbsAdalahAdmin = isAdmin;
+      $('panel-simulator')?.classList.toggle('hidden', !isAdmin);
     }
+
+    function perbaruiFotoAktif(dataUrl, pesanSukses) {
+      if (!userAktif) return;
+      const daftar = muatDaftarAkun();
+      const idx = daftar.findIndex(u => u.akun.toLowerCase() === userAktif.akun.toLowerCase());
+      if (idx === -1) return;
+      daftar[idx] = { ...daftar[idx], foto: dataUrl };
+      simpanDaftarAkun(daftar);
+      userAktif = daftar[idx];
+      window.simpanAkunKeDatabase?.(userAktif);
+      muatProfilKeUI(userAktif);
+      tampilkanPesan('profil-pesan', pesanSukses, 'sukses');
+      setTimeout(() => tampilkanPesan('profil-pesan', '', ''), 3500);
+    }
+
+    function prosesUnggahFoto(event) {
+      const file = event.target.files?.[0];
+      event.target.value = '';
+      if (!file) return;
+      if (!file.type.startsWith('image/')) {
+        return tampilkanPesan('profil-pesan', 'File harus berupa gambar (JPG, PNG, WebP).', 'error');
+      }
+      if (file.size > 10 * 1024 * 1024) {
+        return tampilkanPesan('profil-pesan', 'Ukuran gambar maksimal 10 MB.', 'error');
+      }
+      const reader = new FileReader();
+      reader.onload = () => {
+        const img = new Image();
+        img.onload = () => {
+          const sisi = Math.min(img.width, img.height);
+          const sx = (img.width - sisi) / 2;
+          const sy = (img.height - sisi) / 2;
+          const canvas = document.createElement('canvas');
+          canvas.width = 256;
+          canvas.height = 256;
+          canvas.getContext('2d').drawImage(img, sx, sy, sisi, sisi, 0, 0, 256, 256);
+          perbaruiFotoAktif(canvas.toDataURL('image/jpeg', 0.82), 'Foto profil berhasil diperbarui.');
+        };
+        img.onerror = () => tampilkanPesan('profil-pesan', 'Gagal memproses gambar. Coba file lain.', 'error');
+        img.src = reader.result;
+      };
+      reader.onerror = () => tampilkanPesan('profil-pesan', 'Gagal membaca file gambar.', 'error');
+      reader.readAsDataURL(file);
+    }
+
+    function hapusFotoProfil() {
+      perbaruiFotoAktif('', 'Foto profil dihapus, kembali ke inisial.');
+    }
+
+    function gabungAkunDariDB(dbObj) {
+      if (!dbObj || typeof dbObj !== 'object') return;
+      const peta = new Map();
+      muatDaftarAkun().forEach(u => peta.set(u.akun.toLowerCase(), u));
+      Object.values(dbObj).forEach(u => {
+        if (u && u.akun) peta.set(String(u.akun).toLowerCase(), { foto: '', ...u });
+      });
+      const gabung = pastikanAkunBawaan(Array.from(peta.values()));
+      simpanDaftarAkun(gabung);
+      if (userAktif) {
+        const terbaru = gabung.find(u => u.akun.toLowerCase() === userAktif.akun.toLowerCase());
+        if (terbaru) {
+          userAktif = terbaru;
+          if (!document.activeElement?.closest('#form-profil')) muatProfilKeUI(userAktif);
+        }
+      }
+    }
+    window.__sbsAkun = { AKUN_BAWAAN, muatDaftarAkun, kunciAkunDB, gabungAkunDariDB };
 
     function prosesMasuk(event) {
       event.preventDefault();
@@ -1020,9 +1017,10 @@
         return tampilkanPesan('daftar-pesan', 'Username akun sudah digunakan. Pilih username lain.', 'error');
       }
 
-      const userBaru = { akun, password, nama, jenisKelamin, tanggalLahir: '', email: '', telepon: '', peran: 'Pengguna', instansi: '', alamat: '' };
+      const userBaru = { akun, password, nama, jenisKelamin, tanggalLahir: '', email: '', telepon: '', peran: 'Pengguna', instansi: '', alamat: '', foto: '' };
       daftar.push(userBaru);
       simpanDaftarAkun(daftar);
+      window.simpanAkunKeDatabase?.(userBaru);
       userAktif = userBaru;
       tulisLS(KUNCI_USER_AKTIF, userBaru.akun);
       muatProfilKeUI(userAktif);
@@ -1037,7 +1035,7 @@
       event.preventDefault();
       if (!userAktif) return;
       const daftar = muatDaftarAkun();
-      const idx = daftar.findIndex(u => u.akun === userAktif.akun);
+      const idx = daftar.findIndex(u => u.akun.toLowerCase() === userAktif.akun.toLowerCase());
       if (idx === -1) return;
 
       const diperbarui = { ...daftar[idx] };
@@ -1048,6 +1046,7 @@
       });
       daftar[idx] = diperbarui;
       simpanDaftarAkun(daftar);
+      window.simpanAkunKeDatabase?.(diperbarui);
       userAktif = diperbarui;
       muatProfilKeUI(userAktif);
       tampilkanPesan('profil-pesan', 'Informasi profil berhasil disimpan.', 'sukses');
@@ -1062,10 +1061,11 @@
       if (pwBaru !== pwKonfirm) return tampilkanPesan('pw-pesan', 'Konfirmasi password baru tidak cocok.', 'error');
 
       const daftar = muatDaftarAkun();
-      const idx = daftar.findIndex(u => u.akun === userAktif.akun);
+      const idx = daftar.findIndex(u => u.akun.toLowerCase() === userAktif.akun.toLowerCase());
       if (idx !== -1) {
         daftar[idx].password = pwBaru;
         simpanDaftarAkun(daftar);
+        window.simpanAkunKeDatabase?.(daftar[idx]);
         userAktif = daftar[idx];
       }
       $('form-ubah-password').reset();
@@ -1077,6 +1077,8 @@
       userAktif = null;
       tulisLS(KUNCI_USER_AKTIF, null);
       window.__sbsSudahMasuk = false;
+      window.__sbsAdalahAdmin = false;
+      $('panel-simulator')?.classList.add('hidden');
       window.hentikanSinkronisasiFirebase?.();
       tampilTab('dashboard');
       gantiModeAuth('masuk');
@@ -1124,7 +1126,7 @@
   <!-- Firebase, statistik & ekspor laporan XLSX -->
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
-    import { getDatabase, ref, query, limitToLast, onValue, set, push, remove } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-database.js";
+    import { getDatabase, ref, query, limitToLast, onValue, get, set, push, remove } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-database.js";
 
     const db = getDatabase(initializeApp({
       apiKey: "AIzaSyBNlq-ZUAttr9u8O1XPxHUwKEgOOewTCVg",
@@ -1136,6 +1138,31 @@
       appId: "1:736423984508:web:f4c6b6787d13ad1223b8f9",
       measurementId: "G-RDVXV643BE"
     }));
+
+    // Sinkronisasi daftar akun (termasuk admin & user) serta foto profil ke Firebase Realtime Database
+    const akunRef = akun => ref(db, 'akun_pengguna/' + window.__sbsAkun.kunciAkunDB(akun));
+    window.simpanAkunKeDatabase = userObj => {
+      if (!userObj?.akun) return Promise.resolve();
+      return set(akunRef(userObj.akun), userObj).catch(err => console.warn('Gagal simpan akun ke Firebase:', err.message));
+    };
+
+    (async () => {
+      try {
+        const snap = await get(ref(db, 'akun_pengguna'));
+        const dbAkun = snap.val() || {};
+        for (const def of window.__sbsAkun.AKUN_BAWAAN) {
+          const key = window.__sbsAkun.kunciAkunDB(def.akun);
+          if (!dbAkun[key]) {
+            await set(ref(db, 'akun_pengguna/' + key), def);
+            dbAkun[key] = def;
+          }
+        }
+        window.__sbsAkun.gabungAkunDariDB(dbAkun);
+        onValue(ref(db, 'akun_pengguna'), s => { if (s.val()) window.__sbsAkun.gabungAkunDariDB(s.val()); });
+      } catch (err) {
+        console.warn('Sinkronisasi akun Firebase dilewati (mode lokal):', err.message);
+      }
+    })();
 
     const $ = id => document.getElementById(id);
     const esc = v => String(v ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[m]));
@@ -1256,15 +1283,13 @@
         if (!logs) {
           semuaDataRiwayat = [];
           $('total-data').textContent = '0';
-          $('top-jml-data').textContent = '0';
           container.innerHTML = `<div class="td-cell" style="grid-column:span 5;justify-content:center;color:#9fa6b0">Belum ada data laporan.</div>`;
           return hitungStatistik();
         }
 
         semuaDataRiwayat = Object.values(logs).reverse();
         $('total-data').textContent = semuaDataRiwayat.length;
-        $('top-jml-data').textContent = semuaDataRiwayat.length;
-        container.innerHTML = semuaDataRiwayat.slice(0, 10).map(item => {
+        container.innerHTML = semuaDataRiwayat.map(item => {
           const isDry = adalahModeDry(item.status_ac, item.indikator);
           return `<div class="td-cell"><p>${esc(item.waktu)}</p></div>
             <div class="td-cell"><p class="font-bold">${esc(item.suhu)}°C</p></div>
@@ -1409,8 +1434,9 @@
       remove(ref(db, 'riwayat_lembap')).catch(err => alert('Gagal menghapus riwayat: ' + err.message));
     };
 
-    // 5. Simulator data sensor
+    // 5. Simulator data sensor (khusus admin)
     window.simulasiKirimData = (suhu, kelembapan, kode) => {
+      if (!window.__sbsAdalahAdmin) return;
       const info = daftarKondisi[kode];
       const status_ac = kode === 1 ? 'AC Mode Normal' : 'AC Mode Dry (Aktif Otomatis)';
       const waktu = new Date().toLocaleString('id-ID');
